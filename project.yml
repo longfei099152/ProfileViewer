@@ -1,0 +1,23 @@
+name: ProfileViewer
+options:
+  bundleIdPrefix: com.longfei099152
+  deploymentTarget:
+    iOS: "15.0"
+  platform: iOS
+
+settings:
+  base:
+    PRODUCT_BUNDLE_IDENTIFIER: com.longfei099152.profileviewer
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1"
+
+targets:
+  ProfileViewer:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+    settings:
+      base:
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGN_IDENTITY: ""
